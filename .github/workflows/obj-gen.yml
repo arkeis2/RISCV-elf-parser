@@ -12,6 +12,9 @@ jobs:
     name: Generate RISC-V ELF objects
     runs-on: ubuntu-latest
 
+    env:
+      GIT_DEFAULT_HASH: sha256
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
