@@ -1,0 +1,9 @@
+# Objective
+
+Parse and analyze rv64 elf files.
+
+# Usage
+
+elf files can be generated using the data/obj-gen.sh script from source files
+contained in the data/src directory. The script will compile the source files and
+generate the corresponding elf files in the data/rv64-elf directory.
