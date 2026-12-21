@@ -1,2 +1,4 @@
 *~
+bazel-*
+*.lock
 data/rv64-elf/*
