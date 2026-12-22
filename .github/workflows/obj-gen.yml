@@ -3,6 +3,9 @@ name: RISC-V object generation
 on:
   pull_request:
     branches: [main]
+    paths:
+      - 'data/**'
+      - '.github/workflows/obj-gen.yml'
 
 permissions:
   contents: read
